@@ -9,18 +9,55 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#111713;color:#f5f4ed;font:17px/1.6 system-ui,sans-serif}main,header,footer{max-width:1120px;margin:auto;padding:0 24px}header{padding-top:24px}header a{display:inline-flex;gap:12px;align-items:center;color:#fff;text-decoration:none;font-weight:650}header img{width:32px;height:32px}.hero{padding:60px 0 34px}.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:#b9d1ab}h1{font-size:clamp(2.6rem,7vw,5.25rem);max-width:16ch;line-height:1.04;letter-spacing:-.05em;margin:.16em 0 .28em}h2{font-size:1.22rem;margin:0}.hero p{max-width:55ch;color:#d4ded0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:#1b251e;border:1px solid #36443a;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.card img,.tile{height:170px;width:100%;object-fit:cover}.tile{background:linear-gradient(138deg,#273e43,#563e39 64%,#9f7453);display:grid;place-items:center;font-size:32px;font-weight:680;letter-spacing:-.04em}.info{padding:18px;display:flex;flex-direction:column;flex:1;align-items:flex-start}.info p{margin:8px 0 14px;color:#d4ded0}.button{margin-top:auto;color:#101610;background:#d9e8c9;padding:9px 13px;border-radius:7px;text-decoration:none;font-weight:650}.guide{margin-top:9px;color:#e3efd9;font-size:.92em}footer{padding-top:25px;padding-bottom:30px;color:#c3d1c0;font-size:.9em}a:focus-visible{outline:2px solid #fff;outline-offset:3px}@media(max-width:770px){.grid{grid-template-columns:1fr}.hero{padding-top:37px}.card img,.tile{height:185px}}
 .hero-actions .button{display:inline-flex;align-items:center;min-height:44px;margin-top:3px;padding:10px 16px}.hero-actions .button:hover{background:#edf5e6}
+
+.hero{padding-bottom:25px}.hero-actions{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}.hero-actions .button{gap:9px}.hero-preview,.preview-copy a{display:inline-flex;align-items:center;min-height:44px;color:#e3efd9;text-underline-offset:.2em}.hero .hero-note{margin:8px 0 0;font-size:.85rem;color:#c3d1c0}
+.editor-nav{border-top:1px solid #36443a;padding:15px 0 21px}.editor-nav strong{display:block;margin-bottom:8px}.editor-nav div,.scene-options{display:flex;flex-wrap:wrap;gap:8px}.editor-nav a,.scene-options label span{display:inline-flex;min-height:44px;align-items:center;padding:6px 12px;border:1px solid #657a64;border-radius:8px;color:#f5f4ed;text-decoration:none;font-size:.9rem}.editor-nav a:hover,.scene-options label:hover span{background:#324336}
+.look-preview{display:grid;grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:20px;padding:20px;border:1px solid #36443a;border-radius:16px;background:#1b251e;scroll-margin-top:12px}.preview-copy h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.13;margin:6px 0}.preview-copy p,.shop-end p{color:#d4ded0;margin:6px 0 14px}.look-preview figure{margin:0;min-width:0}.look-preview img{display:block;width:100%;height:auto;border-radius:9px;background:#111713}.look-preview figcaption{font-size:.84rem;margin-top:4px;color:#d4ded0}fieldset{border:0;padding:0;margin:0}legend{font-size:.87rem;font-weight:650;margin-bottom:6px}.scene-options label{position:relative;cursor:pointer}.scene-options input{position:absolute;opacity:0;width:1px;height:1px}.scene-options input:checked+span{background:#d9e8c9;color:#101610;border-color:#d9e8c9}.scene-options input:focus-visible+span{outline:2px solid #fff;outline-offset:3px}
+.editor-heading{margin:25px 0 12px}.card{scroll-margin-top:14px}.shop-end{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-top:20px;padding:18px;border:1px solid #36443a;border-radius:12px}.shop-end p{margin:3px 0}.shop-end .button,.card .button{display:inline-flex;align-items:center;min-height:44px}.shop-end .button{margin:0}
+@media(max-width:770px){main,header,footer{padding-inline:18px}.hero{padding-top:27px}.hero-actions{gap:4px 14px}.look-preview{grid-template-columns:1fr;padding:14px;gap:8px}.preview-copy p{margin-bottom:10px}}
 </style>
 </head>
 <body>
 <header><a href="./"><img src="logo.svg" alt="" width="32" height="32">DesktopPreset</a></header>
 <main>
-<section class="hero"><div class="eyebrow">DesktopPreset · Digital color tools</div><h1>Cinematic Video LUTs</h1><p>Explore color looks for CapCut Desktop, LumaFusion, and DaVinci Resolve. Choose your editing app below and check the Etsy listing for compatible footage and file details before buying.</p><div class="hero-actions"><a class="button" href="https://www.etsy.com/shop/DesktopPreset">Open DesktopPreset on Etsy</a></div></section>
-<section class="grid" aria-label="Video LUTs by editing app">
-<article class="card"><img src="assets/davinci.jpg" alt="DesktopPreset color grading preview for DaVinci Resolve" width="640" height="360"><div class="info"><h2>DaVinci Resolve</h2><p>Kodak-inspired film emulation LUTs and PowerGrades for cinematic grading.</p><a class="button" rel="noopener" href="https://www.etsy.com/listing/4443508025">View Resolve pack on Etsy</a></div></article>
-<article class="card"><img src="assets/lumafusion.jpg" alt="DesktopPreset LUT preview for LumaFusion" width="640" height="360"><div class="info"><h2>LumaFusion</h2><p>Cinematic .CUBE looks for mobile video editing on iPhone and iPad.</p><a class="button" rel="noopener" href="https://www.etsy.com/listing/4355306048">View LumaFusion pack on Etsy</a></div></article>
-<article class="card"><div class="tile" aria-hidden="true">.CUBE</div><div class="info"><h2>CapCut Desktop</h2><p>Find out how to import a .CUBE LUT and check compatibility for your version of CapCut.</p><a class="button" rel="noopener" href="https://www.etsy.com/shop/DesktopPreset">Browse DesktopPreset on Etsy</a><a class="guide" href="guides/capcut-mac-guide-en.html">Read the CapCut import guide</a></div></article>
+<section class="hero"><div class="eyebrow">DesktopPreset · Digital color tools</div><h1>Cinematic Video LUTs</h1><p>Find a film-inspired look for your footage. Preview a real grading example, pick your editor, or browse all DesktopPreset packs and reviews on Etsy.</p><div class="hero-actions"><a class="button" href="https://www.etsy.com/shop/DesktopPreset">Shop all LUTs &amp; presets on Etsy <span aria-hidden="true">↗</span></a><a class="hero-preview" href="#look-preview">Preview the color looks ↓</a></div>
+<p class="hero-note">Digital downloads. Checkout and reviews on Etsy.</p></section>
+<nav class="editor-nav" aria-label="Find LUTs by editing app"><strong>What do you edit in?</strong><div><a href="#resolve">DaVinci Resolve</a><a href="#lumafusion">LumaFusion</a><a href="#capcut">CapCut Desktop</a></div></nav>
+<section class="look-preview" id="look-preview" aria-labelledby="preview-title">
+<div class="preview-copy"><div class="eyebrow">From the actual product listing</div><h2 id="preview-title">See the color grade side by side</h2><p>Three split-screen examples from the Kodak Film Emulation pack for DaVinci Resolve.</p>
+<fieldset id="preview-picker" hidden><legend>Choose a scene</legend><div class="scene-options"><label><input type="radio" name="lut-scene" value="open-field" checked><span>Open field</span></label><label><input type="radio" name="lut-scene" value="desert"><span>Desert</span></label><label><input type="radio" name="lut-scene" value="cars"><span>Cars</span></label></div></fieldset>
+<a class="guide" href="https://www.etsy.com/listing/4443508025">See the DaVinci Resolve pack on Etsy ↗</a></div>
+<figure><img id="scene-image" src="assets/dp-kodak-open-field.webp" alt="Split-screen color grade of three people standing in an open field" width="794" height="548" decoding="async" loading="lazy"><figcaption id="scene-caption" aria-live="polite">Open field · Kodak Film Emulation</figcaption></figure>
 </section>
+<h2 class="editor-heading" id="editor-options">Browse by editor</h2>
+<section class="grid" aria-labelledby="editor-options">
+<article class="card" id="resolve"><img loading="lazy" decoding="async" src="assets/davinci.jpg" alt="DesktopPreset color grading preview for DaVinci Resolve" width="640" height="360"><div class="info"><h2>DaVinci Resolve</h2><p>Kodak-inspired film emulation LUTs and PowerGrades for cinematic grading.</p><a class="button" rel="noopener" href="https://www.etsy.com/listing/4443508025">View Resolve pack on Etsy</a></div></article>
+<article class="card" id="lumafusion"><img loading="lazy" decoding="async" src="assets/lumafusion.jpg" alt="DesktopPreset LUT preview for LumaFusion" width="640" height="360"><div class="info"><h2>LumaFusion</h2><p>Cinematic .CUBE looks for mobile video editing on iPhone and iPad.</p><a class="button" rel="noopener" href="https://www.etsy.com/listing/4355306048">View LumaFusion pack on Etsy</a></div></article>
+<article class="card" id="capcut"><div class="tile" aria-hidden="true">.CUBE</div><div class="info"><h2>CapCut Desktop</h2><p>Find out how to import a .CUBE LUT and check compatibility for your version of CapCut.</p><a class="button" href="https://www.etsy.com/shop/DesktopPreset?section_id=52959394">Browse CapCut packs on Etsy</a><a class="guide" href="guides/capcut-mac-guide-en.html">Read the CapCut import guide</a></div></article>
+</section>
+<div class="shop-end"><div><h2>Looking for photo presets or another app?</h2><p>Browse the full shop for Capture One styles, photo presets and more video LUTs.</p></div><a class="button" href="https://www.etsy.com/shop/DesktopPreset">Open the full Etsy shop ↗</a></div>
 </main>
 <footer>DesktopPreset is an independent shop. Checkout, payment, and digital delivery are handled on Etsy. No physical item is shipped.</footer>
+<script>
+(() => {
+  const picker = document.getElementById('preview-picker');
+  const image = document.getElementById('scene-image');
+  const caption = document.getElementById('scene-caption');
+  const scenes = {
+    'open-field': ['Open field', 'three people standing in an open field'],
+    desert: ['Desert', 'a woman in a desert landscape'],
+    cars: ['Cars', 'sports cars parked in daylight']
+  };
+  picker.addEventListener('change', (event) => {
+    const key = event.target.value;
+    if (!Object.hasOwn(scenes, key)) return;
+    const [label, subject] = scenes[key];
+    image.alt = 'Split-screen color grade of ' + subject;
+    image.src = 'assets/dp-kodak-' + key + '.webp';
+    caption.textContent = label + ' · Kodak Film Emulation';
+  });
+  picker.hidden = false;
+})();
+</script>
 </body>
 </html>
